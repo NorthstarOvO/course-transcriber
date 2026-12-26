@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.obj
+*.exe
+*.wav
+*.mp4
+*.srt
+文稿.*
+.env
+models/
+
